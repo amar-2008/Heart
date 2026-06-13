@@ -1,0 +1,6 @@
+{
+  "name": "Hearts Bridge",
+  "description": "An interactive digital gift platform for long-distance couples to share love letters, virtual coupons, cassette songs, and future wishes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
